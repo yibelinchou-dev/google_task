@@ -1,0 +1,159 @@
+[
+  {
+    "pain_point_id": "998e3779-b48f-5a5a-bda0-c4aa50195619",
+    "impact": 7,
+    "confidence": 6,
+    "ease": 3,
+    "ai_reasoning": "M365 admin MFA lockout with no human support path (51 ups, 30 comments) is acute enterprise pain. Hard for indie to own—solution lives inside Microsoft support stack—but a status/escalation concierge or backup-admin checklist SaaS is possible.",
+    "red_flags": [
+      "Microsoft-controlled support",
+      "Enterprise sales cycles",
+      "Hard to differentiate from MS partners"
+    ]
+  },
+  {
+    "pain_point_id": "10c2a8a4-3b83-5283-b27b-4cd9b98f2081",
+    "impact": 5,
+    "confidence": 5,
+    "ease": 4,
+    "ai_reasoning": "Indie OSS monetization Ask HN is a perennial career question, not a concrete workflow pain with clear WTP. Advice/community more than a product wedge.",
+    "red_flags": [
+      "Career advice not product",
+      "Crowded content market"
+    ]
+  },
+  {
+    "pain_point_id": "f532a9b0-8664-5526-bd30-dfcfce1ce458",
+    "impact": 4,
+    "confidence": 4,
+    "ease": 3,
+    "ai_reasoning": "Hardware buying advice for local LLMs is research/community, not a recurring SaaS pain. Affiliate guides exist; weak productization.",
+    "red_flags": [
+      "One-time purchase advice",
+      "Not a SaaS workflow"
+    ]
+  },
+  {
+    "pain_point_id": "17560861-04ab-540b-b4be-cf461753d4ea",
+    "impact": 5,
+    "confidence": 5,
+    "ease": 4,
+    "ai_reasoning": "Unpaid lengthy take-homes and payment chase after withdrawal are real hiring-process pain, but infrequent and legally/socially messy to productize beyond templates or escrow.",
+    "red_flags": [
+      "Low frequency per user",
+      "Legal/social dynamics",
+      "Thin willingness to pay"
+    ]
+  },
+  {
+    "pain_point_id": "364adb8c-3cf0-5441-9554-f915c1210466",
+    "impact": 5,
+    "confidence": 6,
+    "ease": 6,
+    "ai_reasoning": "iPhone Duo / foldable parity gap in Google Tasks. Niche device class; weak alone as a product wedge but adds to Tasks refugee cluster.",
+    "red_flags": [
+      "Niche foldable users",
+      "Google may ship Duo layout"
+    ]
+  },
+  {
+    "pain_point_id": "00c6a5ab-162a-57af-87fa-c500ac7caebb",
+    "impact": 7,
+    "confidence": 7,
+    "ease": 7,
+    "ai_reasoning": "Missing in-app search for Google Tasks is a concrete power-user gap also echoed in longer reviews. High ease for an alternative app to ship full-text search.",
+    "red_flags": [
+      "Single-product App Store echo",
+      "Todoist/Reminders already searchable"
+    ]
+  },
+  {
+    "pain_point_id": "afa86832-6833-58ae-8792-f03a072aae75",
+    "impact": 6,
+    "confidence": 6,
+    "ease": 6,
+    "ai_reasoning": "Missing iOS badges vs Apple Reminders blocks users who want Google integration with reminder UX. Clear parity feature for a Tasks alternative.",
+    "red_flags": [
+      "OS notification permission complexity",
+      "Single app reviews"
+    ]
+  },
+  {
+    "pain_point_id": "0cda3e7d-ef27-5977-a20f-53b3e9418cd3",
+    "impact": 4,
+    "confidence": 5,
+    "ease": 5,
+    "ai_reasoning": "Short disappointment about missing Duo app at launch; reinforces foldable parity theme but thin as standalone opportunity.",
+    "red_flags": [
+      "Very short review",
+      "Device niche"
+    ]
+  },
+  {
+    "pain_point_id": "bb95943e-4e02-553a-9556-16ea7949885e",
+    "impact": 8,
+    "confidence": 7,
+    "ease": 6,
+    "ai_reasoning": "Detailed review: browser has search, app does not; no archive with timestamps; Completed pile congests. Explicit long-term neglect critique—strong Tasks refugee signal for archive+search MVP.",
+    "red_flags": [
+      "Google may iterate",
+      "Crowded task-app market"
+    ]
+  },
+  {
+    "pain_point_id": "13d6d723-de8d-51cd-810c-373e6ebf9fb1",
+    "impact": 3,
+    "confidence": 5,
+    "ease": 8,
+    "ai_reasoning": "Review-prompt nag is generic UX complaint, not a product category. Low impact for new venture.",
+    "red_flags": [
+      "Generic UX complaint",
+      "Not a business wedge"
+    ]
+  },
+  {
+    "pain_point_id": "ee956b76-4dc4-5a61-a700-295eaa5bb7ec",
+    "impact": 6,
+    "confidence": 7,
+    "ease": 7,
+    "ai_reasoning": "iPad muscle-memory break after + button move—classic UI regression anger. Supports demand for stable multi-list UX from an alternative.",
+    "red_flags": [
+      "Google could revert",
+      "Single-surface complaint"
+    ]
+  },
+  {
+    "pain_point_id": "e2c9afc2-11b0-5e12-a04e-fd3cb5fe094c",
+    "impact": 8,
+    "confidence": 8,
+    "ease": 7,
+    "ai_reasoning": "Lower-left category/list menu removed in new version—core multi-list navigation regression matching Nov 1 cluster. High confidence this is the Tasks refugee spine.",
+    "red_flags": [
+      "Single-source App Store",
+      "Incumbent may restore menu"
+    ]
+  },
+  {
+    "pain_point_id": "44f683e8-f2d8-50e0-87ef-865eb7ddb2f3",
+    "impact": 9,
+    "confidence": 8,
+    "ease": 6,
+    "ai_reasoning": "Hamburger removed; side-scroll for many lists; explicit 'I need to find a new now' switch intent. Strongest commercial signal in this run's Tasks cluster despite single-source echo dampening.",
+    "red_flags": [
+      "High switching cost of decades of lists",
+      "Todoist/Things already compete",
+      "single-source echo"
+    ]
+  },
+  {
+    "pain_point_id": "baa075ca-7355-5037-a6d8-0212ea13876d",
+    "impact": 7,
+    "confidence": 7,
+    "ease": 5,
+    "ai_reasoning": "Recurring tasks not showing in Google Calendar across 2 updates; user cannot find real support ticket path. Calendar sync is table-stakes for a Tasks replacement Pro tier.",
+    "red_flags": [
+      "Depends on Google Calendar APIs",
+      "Support-ticket meta pain"
+    ]
+  }
+]

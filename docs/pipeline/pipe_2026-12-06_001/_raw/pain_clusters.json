@@ -1,0 +1,85 @@
+{
+  "pain_point_count": 14,
+  "cluster_count": 3,
+  "multi_member_clusters": 3,
+  "by_pain_point_id": {
+    "364adb8c-3cf0-5441-9554-f915c1210466": "misc@google_tasks_get_things_done",
+    "00c6a5ab-162a-57af-87fa-c500ac7caebb": "misc@google_tasks_get_things_done",
+    "afa86832-6833-58ae-8792-f03a072aae75": "misc@google_tasks_get_things_done",
+    "0cda3e7d-ef27-5977-a20f-53b3e9418cd3": "misc@google_tasks_get_things_done",
+    "bb95943e-4e02-553a-9556-16ea7949885e": "misc@google_tasks_get_things_done",
+    "13d6d723-de8d-51cd-810c-373e6ebf9fb1": "misc@google_tasks_get_things_done",
+    "ee956b76-4dc4-5a61-a700-295eaa5bb7ec": "misc@google_tasks_get_things_done",
+    "e2c9afc2-11b0-5e12-a04e-fd3cb5fe094c": "misc@google_tasks_get_things_done",
+    "44f683e8-f2d8-50e0-87ef-865eb7ddb2f3": "misc@google_tasks_get_things_done",
+    "baa075ca-7355-5037-a6d8-0212ea13876d": "misc@google_tasks_get_things_done",
+    "998e3779-b48f-5a5a-bda0-c4aa50195619": "misc@ask_hn",
+    "10c2a8a4-3b83-5283-b27b-4cd9b98f2081": "misc@ask_hn",
+    "f532a9b0-8664-5526-bd30-dfcfce1ce458": "payment_hold@ask_hn",
+    "17560861-04ab-540b-b4be-cf461753d4ea": "payment_hold@ask_hn"
+  },
+  "clusters": [
+    {
+      "cluster_id": "misc@google_tasks_get_things_done",
+      "theme": "misc",
+      "product": "google_tasks_get_things_done",
+      "size": 10,
+      "source_count": 1,
+      "pain_point_ids": [
+        "364adb8c-3cf0-5441-9554-f915c1210466",
+        "00c6a5ab-162a-57af-87fa-c500ac7caebb",
+        "afa86832-6833-58ae-8792-f03a072aae75",
+        "0cda3e7d-ef27-5977-a20f-53b3e9418cd3",
+        "bb95943e-4e02-553a-9556-16ea7949885e",
+        "13d6d723-de8d-51cd-810c-373e6ebf9fb1",
+        "ee956b76-4dc4-5a61-a700-295eaa5bb7ec",
+        "e2c9afc2-11b0-5e12-a04e-fd3cb5fe094c",
+        "44f683e8-f2d8-50e0-87ef-865eb7ddb2f3",
+        "baa075ca-7355-5037-a6d8-0212ea13876d"
+      ],
+      "commercial_hints": {
+        "switch_intent_ratio": 0.0,
+        "platform_bug_ratio": 0.0,
+        "workaround_ratio": 0.0,
+        "single_source_echo": true,
+        "persistence_hint": "structural"
+      }
+    },
+    {
+      "cluster_id": "misc@ask_hn",
+      "theme": "misc",
+      "product": "ask_hn",
+      "size": 2,
+      "source_count": 1,
+      "pain_point_ids": [
+        "998e3779-b48f-5a5a-bda0-c4aa50195619",
+        "10c2a8a4-3b83-5283-b27b-4cd9b98f2081"
+      ],
+      "commercial_hints": {
+        "switch_intent_ratio": 0.0,
+        "platform_bug_ratio": 0.0,
+        "workaround_ratio": 0.0,
+        "single_source_echo": false,
+        "persistence_hint": "structural"
+      }
+    },
+    {
+      "cluster_id": "payment_hold@ask_hn",
+      "theme": "payment_hold",
+      "product": "ask_hn",
+      "size": 2,
+      "source_count": 1,
+      "pain_point_ids": [
+        "f532a9b0-8664-5526-bd30-dfcfce1ce458",
+        "17560861-04ab-540b-b4be-cf461753d4ea"
+      ],
+      "commercial_hints": {
+        "switch_intent_ratio": 0.0,
+        "platform_bug_ratio": 0.0,
+        "workaround_ratio": 0.0,
+        "single_source_echo": false,
+        "persistence_hint": "structural"
+      }
+    }
+  ]
+}

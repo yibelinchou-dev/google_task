@@ -1,0 +1,131 @@
+[
+  {
+    "pain_point_id": "998e3779-b48f-5a5a-bda0-c4aa50195619",
+    "title_zh": "Ask HN：如何联系到微软真人客服解决问题？",
+    "ai_reasoning_zh": "M365管理员因MFA误配被锁，无人客服通道（51赞/30评）。痛点尖锐但解法多在微软支持栈内，独立产品难端到端接手。",
+    "red_flags_zh": [
+      "微软掌控支持",
+      "企业销售周期长",
+      "难与MS合作伙伴差异化"
+    ]
+  },
+  {
+    "pain_point_id": "10c2a8a4-3b83-5283-b27b-4cd9b98f2081",
+    "title_zh": "Ask HN：独立工程师如何靠开源谋生？",
+    "ai_reasoning_zh": "开源贡献者求自由职业与合同路径，更像职业咨询而非可产品化的业务流程痛点。",
+    "red_flags_zh": [
+      "职业建议非产品",
+      "内容市场拥挤"
+    ]
+  },
+  {
+    "pain_point_id": "f532a9b0-8664-5526-bd30-dfcfce1ce458",
+    "title_zh": "求购本地AI机器建议",
+    "ai_reasoning_zh": "买本地大模型硬件的调研帖，一次性消费建议，难做成持续SaaS。",
+    "red_flags_zh": [
+      "一次性采购咨询",
+      "非SaaS工作流"
+    ]
+  },
+  {
+    "pain_point_id": "17560861-04ab-540b-b4be-cf461753d4ea",
+    "title_zh": "Ask HN：YC公司不付take-home，怎么办？",
+    "ai_reasoning_zh": "长take-home后拖欠付款，招聘流程痛真实，但频次低、法务/社会关系复杂，产品化空间薄。",
+    "red_flags_zh": [
+      "单用户频次低",
+      "法务社会因素",
+      "付费意愿弱"
+    ]
+  },
+  {
+    "pain_point_id": "364adb8c-3cf0-5441-9554-f915c1210466",
+    "title_zh": "未适配iPhone Duo大屏",
+    "ai_reasoning_zh": "折叠屏全屏缺失，设备利基；可并入Tasks难民簇，单独切口弱。",
+    "red_flags_zh": [
+      "折叠屏用户少",
+      "谷歌可能补齐"
+    ]
+  },
+  {
+    "pain_point_id": "00c6a5ab-162a-57af-87fa-c500ac7caebb",
+    "title_zh": "缺少基本搜索功能",
+    "ai_reasoning_zh": "应用内无关键词搜索，与长评中的归档/搜索诉求一致，替代App易交付全文搜索。",
+    "red_flags_zh": [
+      "单产品App Store回声",
+      "Todoist等已有搜索"
+    ]
+  },
+  {
+    "pain_point_id": "afa86832-6833-58ae-8792-f03a072aae75",
+    "title_zh": "需要角标提醒",
+    "ai_reasoning_zh": "缺少iOS角标，想要谷歌集成又要提醒能力；可作为替代App的对等功能。",
+    "red_flags_zh": [
+      "通知权限复杂",
+      "单App评论"
+    ]
+  },
+  {
+    "pain_point_id": "0cda3e7d-ef27-5977-a20f-53b3e9418cd3",
+    "title_zh": "iPhone Duo版应用在哪？",
+    "ai_reasoning_zh": "短评表达发布日未交付Duo适配，强化折叠屏主题但证据薄。",
+    "red_flags_zh": [
+      "评论极短",
+      "设备利基"
+    ]
+  },
+  {
+    "pain_point_id": "bb95943e-4e02-553a-9556-16ea7949885e",
+    "title_zh": "需要改进",
+    "ai_reasoning_zh": "浏览器能搜App不能；无带时间戳归档；Completed堆积——Tasks难民归档+搜索MVP的强信号。",
+    "red_flags_zh": [
+      "谷歌可能迭代",
+      "待办市场拥挤"
+    ]
+  },
+  {
+    "pain_point_id": "13d6d723-de8d-51cd-810c-373e6ebf9fb1",
+    "title_zh": "别再催评了！",
+    "ai_reasoning_zh": "催评骚扰属通用UX抱怨，几乎不是创业切口。",
+    "red_flags_zh": [
+      "通用UX抱怨",
+      "非商业楔子"
+    ]
+  },
+  {
+    "pain_point_id": "ee956b76-4dc4-5a61-a700-295eaa5bb7ec",
+    "title_zh": "无故挪动了+按钮",
+    "ai_reasoning_zh": "iPad肌肉记忆被打破，支撑「稳定多列表UX」替代需求。",
+    "red_flags_zh": [
+      "谷歌可回滚",
+      "单界面抱怨"
+    ]
+  },
+  {
+    "pain_point_id": "e2c9afc2-11b0-5e12-a04e-fd3cb5fe094c",
+    "title_zh": "新版本是降级",
+    "ai_reasoning_zh": "左下角分类/列表菜单消失，与11-01簇同一导航回退主线，置信度高。",
+    "red_flags_zh": [
+      "单源App Store",
+      "官方可能恢复菜单"
+    ]
+  },
+  {
+    "pain_point_id": "44f683e8-f2d8-50e0-87ef-865eb7ddb2f3",
+    "title_zh": "多列表切换不再高效",
+    "ai_reasoning_zh": "汉堡菜单取消后只能横滑；明确「现在就要另找替代」。本跑Tasks簇最强商业信号（ICE 324，单源回声已降权）。",
+    "red_flags_zh": [
+      "十年列表迁移成本高",
+      "Todoist/Things竞争",
+      "单源回声"
+    ]
+  },
+  {
+    "pain_point_id": "baa075ca-7355-5037-a6d8-0212ea13876d",
+    "title_zh": "重复任务不再出现在Google日历",
+    "ai_reasoning_zh": "两次更新仍不同步到日历，且找不到真正工单入口；日历同步是替代App Pro档表项。",
+    "red_flags_zh": [
+      "依赖Google日历API",
+      "工单入口元痛点"
+    ]
+  }
+]

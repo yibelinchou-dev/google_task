@@ -1,0 +1,297 @@
+{
+  "pipeline_id": "pipe_2026-12-06_001",
+  "generated_at": "2026-12-06T01:23:44Z",
+  "count": 14,
+  "pain_points": [
+    {
+      "id": "998e3779-b48f-5a5a-bda0-c4aa50195619",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50773852",
+      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+      "raw_content": "I have been locked out of my Microsoft 365 tenant admin account for more than 72 hours now. I misconfigured an MFA setting and locked myself out.\n\nIt is impossible to talk to a human at Microsoft. When you call the technical support number, the robot refers you to some MS support site and then hangs up. No incantation (and I have tried many) gets you a different outcome. It's the digital equivalent to calling 911 with a gunshot wound and the AI operator tells you to visit WebMD and then hangs up!\n\nIt seems that the only way to get help is to file a ticket inside the M365 admin portal, the very thing I am locked out of.\n\nSo I filed a ticket in a different tenant admin account that I am lucky enough to have, and I was finally contacted by a MS support technician in India about 12 hours later. His only job seemed to be to spend 30 minutes acknowledging that my ticket was legitimate, and then turned me over to the \"Data Protection Team\". More than 24 hours after that I was contacted by somebody from said Team, who spent another 30 mins authenticating me and trying to restore my access, but it turned out reasons he himself did not understand that he was unable to do so and that this would be turned over to some other department. Another 24 hours have passed and I have yet to be contacted since.\n\nDoes anybody have a way to reach a human at Microsoft directly to fix this problem?\n\nTo the many Microsoft engineers/employees who frequent this forum: why are you guys doing this to your customers?",
+      "signals": {
+        "upvotes": 51,
+        "comments_count": 30,
+        "sentiment": "negative"
+      },
+      "extracted_keywords": [
+        "microsoft-365",
+        "support",
+        "mfa",
+        "lockout",
+        "enterprise",
+        "customer-service"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "ask_hn"
+    },
+    {
+      "id": "10c2a8a4-3b83-5283-b27b-4cd9b98f2081",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50713247",
+      "title": "Ask HN: How do independent engineers make a living from open-source work?",
+      "raw_content": "I am a software engineer and open-source contributor mainly working with Rust, Go, Python.\n\nI have contributed to several open-source projects, including kiviDB and Reth, working on database internals, performance optimization, memory management, concurrency and distributed systems. I have also reported several security vulnerabilities in open-source infrastructure.\n\nI am currently exploring AI infrastructure, Ai agent security, multi-agent authorization, and blockchain infrasturture.\n\ni want to get into freelancing and make a steady living through open-source development and engineering contracts. I enjoy solving challenging engineering problems and want the freedom to spend time on independent research and development.\n\nI'd love to hear from people who have taken a similar path:\n\n- How do you find paid open-source development opportunities?\n\n- Do startups hire independent open-source contributors?\n\n- Are there any platforms or communities you'd recommend?\n\n- How do you connect with companies that are willing to fund open-source development and research?\n\nGithub - https://github.com/Parikalp-Bhardwaj\n\nWebsite - https://parikalpbhardwaj.com\n\nI'd appreciate any advice or personal experiences you can share",
+      "signals": {
+        "upvotes": 25,
+        "comments_count": 30,
+        "sentiment": "mixed"
+      },
+      "extracted_keywords": [
+        "open-source",
+        "freelance",
+        "monetization",
+        "indie",
+        "contracts"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "ask_hn"
+    },
+    {
+      "id": "f532a9b0-8664-5526-bd30-dfcfce1ce458",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50708743",
+      "title": "Advice buying local AI machine",
+      "raw_content": "Does anybody know of a community I can join and learn about local AI hardware?\n\nI'm considering spending 10 - 15k on a box that can run local models. I'd like to know what you can get in that price range.\n\nBefore I get to deep, I'd also love to see video of how fast this hardware actually runs. What does a conversation with an AI on this hardware look like? Is it real-time, or minuets, or hours between responses? I'm having difficulty finding this on YouTube. Who should I follow?\n\nLong boring story about why I'm considering spending this money.\n\nWhile walking the dog this morning I was thinking about peoples fears of mass unemployment. I just don't think employers are going to want to replace all of their staff with an AI subscription. If they do, their business is completely dependent on AI providers. Strategically it seems like a bad idea.\n\nWhat even is your business if you have outsourced your core competencies?\n\nInstead, I think businesses will want hold onto their teams, retain technical skills, and reserve the ability to run their own AI instances if they need to.\n\nBusinesses are going to want to grow with AI, not replace themselves with AI.\n\nI'm nearing the end of my career, and could probably retire, but this AI thing is huge, exciting, fascinating, and... I think there is going to a lot of demand for local AI. I'd like to start learning about it with hands on experience.",
+      "signals": {
+        "upvotes": 13,
+        "comments_count": 15,
+        "sentiment": "neutral"
+      },
+      "extracted_keywords": [
+        "local-ai",
+        "hardware",
+        "llm",
+        "self-host"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "ask_hn"
+    },
+    {
+      "id": "17560861-04ab-540b-b4be-cf461753d4ea",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50673800",
+      "title": "Ask HN: YC startup not paying for a take-home. What to do?",
+      "raw_content": "First of all, using a throwaway as I am not comfortable going fully public yet, but this post has enough information that the involved parties will know who I am and how to reach out.\n\nEarlier in the year I was approached by a prominent YC startup of a recent batch for an interview process, which included a fairly lengthy take home, took me 14 hours of work.\n\nAfter submitting the project and going through a debrief interview, communication with the company became increasingly difficult. Eventually, I decided to withdraw from the process and requested payment for the take-home assignment.\n\nWhat followed was months of back and forth trying to get paid, without any resolution. Among other things, they requested a specific payment method that had never been disclosed beforehand, which I couldn't provide. There was also a disagreement about the amount I was supposed to receive.\n\nEventually, I gave up. The whole experience was taking a toll on my mental health. I've never felt so poorly treated by a company throughout a hiring process.\n\nAs a last attempt, I reached out to Y Combinator directly via info@ycombinator.com and to their batch GP, who turned out to be Garry Tan himself. I didn't particularly expect a response, but I tried anyway.\n\nFunny enough, earlier this week I received another recruiting email from one of the company's co-founders. I then replied asking that I get paid for the previous take home... no response :)\n\nSo I decided to not give up anymore as this is a pretty fucked up thing to do with people out there, I just don't know what to do.\n\nWhat can I do in this situation? Has anyone dealt with something similar, particularly with a YC company? Is there a reasonable way to escalate this, or get Y Combinator to help hold one of its companies accountable?\n\nI'd just like to get paid for the work I did and hopefully prevent other candidates from going through the same experience.",
+      "signals": {
+        "upvotes": 13,
+        "comments_count": 19,
+        "sentiment": "negative"
+      },
+      "extracted_keywords": [
+        "hiring",
+        "take-home",
+        "payment",
+        "yc",
+        "interview"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "ask_hn"
+    },
+    {
+      "id": "364adb8c-3cf0-5441-9554-f915c1210466",
+      "source": "app_store",
+      "source_url": "https://apps.apple.com/app/id1353634006",
+      "title": "Not formatted for iPhone Duo",
+      "raw_content": "Please app date the app to use the full screen of an iPhone Duo when it is unfolded.",
+      "signals": {
+        "upvotes": 40,
+        "comments_count": 0,
+        "sentiment": "negative"
+      },
+      "extracted_keywords": [
+        "google-tasks",
+        "iphone",
+        "duo",
+        "missing-feature",
+        "parity"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "Google Tasks: Get Things Done"
+    },
+    {
+      "id": "00c6a5ab-162a-57af-87fa-c500ac7caebb",
+      "source": "app_store",
+      "source_url": "https://apps.apple.com/app/id1353634006",
+      "title": "basic search function missing",
+      "raw_content": "basic search function missing",
+      "signals": {
+        "upvotes": 40,
+        "comments_count": 0,
+        "sentiment": "negative"
+      },
+      "extracted_keywords": [
+        "google-tasks",
+        "search",
+        "ios",
+        "missing-feature"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "Google Tasks: Get Things Done"
+    },
+    {
+      "id": "afa86832-6833-58ae-8792-f03a072aae75",
+      "source": "app_store",
+      "source_url": "https://apps.apple.com/app/id1353634006",
+      "title": "Needs badges",
+      "raw_content": "Not having IOS badges like how Apple reminders has makes this app a lot less useful for reminders. I want to use this instead of iOS reminders due to Google integration but it doesn’t have badges",
+      "signals": {
+        "upvotes": 40,
+        "comments_count": 0,
+        "sentiment": "negative"
+      },
+      "extracted_keywords": [
+        "google-tasks",
+        "ios",
+        "badges",
+        "reminders",
+        "parity"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "Google Tasks: Get Things Done"
+    },
+    {
+      "id": "0cda3e7d-ef27-5977-a20f-53b3e9418cd3",
+      "source": "app_store",
+      "source_url": "https://apps.apple.com/app/id1353634006",
+      "title": "Where’s the iPhone Duo app?",
+      "raw_content": "Google has the resources to have had this ready on launch. Disappointing.",
+      "signals": {
+        "upvotes": 40,
+        "comments_count": 0,
+        "sentiment": "negative"
+      },
+      "extracted_keywords": [
+        "google-tasks",
+        "iphone-duo",
+        "launch",
+        "parity"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "Google Tasks: Get Things Done"
+    },
+    {
+      "id": "bb95943e-4e02-553a-9556-16ea7949885e",
+      "source": "app_store",
+      "source_url": "https://apps.apple.com/app/id1353634006",
+      "title": "Needs improvement.",
+      "raw_content": "It’s like the tool isn’t fully baked. Browser version works better because you can key word search, but not in the app. Neither version let you archive completed tasks for future reference. They just accumulate in the Completed section below which would get congested and have no time stamp relevance when the task was completed. \n\nThe Tasks app is like so many other Google products. They don’t improve. They start ok but then there is no long term cycle of development. Google can and should do better if they want to retain subscribers.",
+      "signals": {
+        "upvotes": 40,
+        "comments_count": 0,
+        "sentiment": "negative"
+      },
+      "extracted_keywords": [
+        "google-tasks",
+        "search",
+        "archive",
+        "completed-tasks",
+        "ios"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "Google Tasks: Get Things Done"
+    },
+    {
+      "id": "13d6d723-de8d-51cd-810c-373e6ebf9fb1",
+      "source": "app_store",
+      "source_url": "https://apps.apple.com/app/id1353634006",
+      "title": "Stop asking for reviews!",
+      "raw_content": "Stop asking for reviews!",
+      "signals": {
+        "upvotes": 40,
+        "comments_count": 0,
+        "sentiment": "negative"
+      },
+      "extracted_keywords": [
+        "google-tasks",
+        "reviews",
+        "nag",
+        "ux",
+        "ios"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "Google Tasks: Get Things Done"
+    },
+    {
+      "id": "ee956b76-4dc4-5a61-a700-295eaa5bb7ec",
+      "source": "app_store",
+      "source_url": "https://apps.apple.com/app/id1353634006",
+      "title": "Moved the + button for no reason",
+      "raw_content": "Now I'm sitting like an idiot tapping the bottle middle of the ipad screen where the button was. Muscle memory is strong, and this change is useless",
+      "signals": {
+        "upvotes": 40,
+        "comments_count": 0,
+        "sentiment": "negative"
+      },
+      "extracted_keywords": [
+        "google-tasks",
+        "ui-regression",
+        "muscle-memory",
+        "ipad"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "Google Tasks: Get Things Done"
+    },
+    {
+      "id": "e2c9afc2-11b0-5e12-a04e-fd3cb5fe094c",
+      "source": "app_store",
+      "source_url": "https://apps.apple.com/app/id1353634006",
+      "title": "New version is a downgrade",
+      "raw_content": "Where is the list of categories that used to be in the lower left hand menu button?- where have they gone with the new version",
+      "signals": {
+        "upvotes": 40,
+        "comments_count": 0,
+        "sentiment": "negative"
+      },
+      "extracted_keywords": [
+        "google-tasks",
+        "lists",
+        "menu",
+        "ui-regression",
+        "navigation"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "Google Tasks: Get Things Done"
+    },
+    {
+      "id": "44f683e8-f2d8-50e0-87ef-865eb7ddb2f3",
+      "source": "app_store",
+      "source_url": "https://apps.apple.com/app/id1353634006",
+      "title": "No Longer Efficient for Multiple Lists",
+      "raw_content": "I absolutely despise that the little hamburger menu was taken away to flip through the many lists I have. Instead I have to waste more time scrolling side to side instead of picking from a list now. I need to find a new now because this is no longer efficient.",
+      "signals": {
+        "upvotes": 40,
+        "comments_count": 0,
+        "sentiment": "negative"
+      },
+      "extracted_keywords": [
+        "google-tasks",
+        "multi-list",
+        "hamburger",
+        "switch-intent",
+        "navigation"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "Google Tasks: Get Things Done"
+    },
+    {
+      "id": "baa075ca-7355-5037-a6d8-0212ea13876d",
+      "source": "app_store",
+      "source_url": "https://apps.apple.com/app/id1353634006",
+      "title": "Repeating tasks no longer show up in Google Calendar",
+      "raw_content": "There have been 2 updates and this issue still hasn’t been fixed. How do I put in an actual support ticket?",
+      "signals": {
+        "upvotes": 40,
+        "comments_count": 0,
+        "sentiment": "negative"
+      },
+      "extracted_keywords": [
+        "google-tasks",
+        "calendar-sync",
+        "recurring",
+        "support"
+      ],
+      "extracted_at": "2026-12-06T01:23:44Z",
+      "source_label": "Google Tasks: Get Things Done"
+    }
+  ]
+}

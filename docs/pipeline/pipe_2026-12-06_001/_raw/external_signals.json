@@ -1,0 +1,192 @@
+{
+  "pipeline_id": "pipe_2026-12-06_001",
+  "mode": "broad",
+  "known_competitors": [],
+  "pain_point_count": 14,
+  "switch_intent_hits": 0,
+  "github_enriched": 0,
+  "by_pain_point_id": {
+    "998e3779-b48f-5a5a-bda0-c4aa50195619": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    },
+    "10c2a8a4-3b83-5283-b27b-4cd9b98f2081": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    },
+    "f532a9b0-8664-5526-bd30-dfcfce1ce458": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    },
+    "17560861-04ab-540b-b4be-cf461753d4ea": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    },
+    "364adb8c-3cf0-5441-9554-f915c1210466": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    },
+    "00c6a5ab-162a-57af-87fa-c500ac7caebb": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    },
+    "afa86832-6833-58ae-8792-f03a072aae75": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    },
+    "0cda3e7d-ef27-5977-a20f-53b3e9418cd3": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    },
+    "bb95943e-4e02-553a-9556-16ea7949885e": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    },
+    "13d6d723-de8d-51cd-810c-373e6ebf9fb1": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    },
+    "ee956b76-4dc4-5a61-a700-295eaa5bb7ec": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    },
+    "e2c9afc2-11b0-5e12-a04e-fd3cb5fe094c": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    },
+    "44f683e8-f2d8-50e0-87ef-865eb7ddb2f3": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    },
+    "baa075ca-7355-5037-a6d8-0212ea13876d": {
+      "switch_intent": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "workaround": {
+        "detected": false,
+        "phrases": [],
+        "score": 1
+      },
+      "platform_bug_signal": false
+    }
+  }
+}

@@ -1,0 +1,138 @@
+[
+  {
+    "sentiment": "negative",
+    "keywords": [
+      "microsoft-365",
+      "support",
+      "mfa",
+      "lockout",
+      "enterprise",
+      "customer-service"
+    ]
+  },
+  {
+    "sentiment": "mixed",
+    "keywords": [
+      "open-source",
+      "freelance",
+      "monetization",
+      "indie",
+      "contracts"
+    ]
+  },
+  {
+    "sentiment": "neutral",
+    "keywords": [
+      "local-ai",
+      "hardware",
+      "llm",
+      "self-host"
+    ]
+  },
+  {
+    "sentiment": "negative",
+    "keywords": [
+      "hiring",
+      "take-home",
+      "payment",
+      "yc",
+      "interview"
+    ]
+  },
+  {
+    "sentiment": "negative",
+    "keywords": [
+      "google-tasks",
+      "iphone",
+      "duo",
+      "missing-feature",
+      "parity"
+    ]
+  },
+  {
+    "sentiment": "negative",
+    "keywords": [
+      "google-tasks",
+      "search",
+      "ios",
+      "missing-feature"
+    ]
+  },
+  {
+    "sentiment": "negative",
+    "keywords": [
+      "google-tasks",
+      "ios",
+      "badges",
+      "reminders",
+      "parity"
+    ]
+  },
+  {
+    "sentiment": "negative",
+    "keywords": [
+      "google-tasks",
+      "iphone-duo",
+      "launch",
+      "parity"
+    ]
+  },
+  {
+    "sentiment": "negative",
+    "keywords": [
+      "google-tasks",
+      "search",
+      "archive",
+      "completed-tasks",
+      "ios"
+    ]
+  },
+  {
+    "sentiment": "negative",
+    "keywords": [
+      "google-tasks",
+      "reviews",
+      "nag",
+      "ux",
+      "ios"
+    ]
+  },
+  {
+    "sentiment": "negative",
+    "keywords": [
+      "google-tasks",
+      "ui-regression",
+      "muscle-memory",
+      "ipad"
+    ]
+  },
+  {
+    "sentiment": "negative",
+    "keywords": [
+      "google-tasks",
+      "lists",
+      "menu",
+      "ui-regression",
+      "navigation"
+    ]
+  },
+  {
+    "sentiment": "negative",
+    "keywords": [
+      "google-tasks",
+      "multi-list",
+      "hamburger",
+      "switch-intent",
+      "navigation"
+    ]
+  },
+  {
+    "sentiment": "negative",
+    "keywords": [
+      "google-tasks",
+      "calendar-sync",
+      "recurring",
+      "support"
+    ]
+  }
+]
