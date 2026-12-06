@@ -1,0 +1,129 @@
+{
+  "pipeline_id": "pipe_2026-12-06_001",
+  "locale": "zh",
+  "generated_at": "2026-12-06T01:42:54Z",
+  "source_file": "runs/pipe_2026-12-06_001/3_opportunity.json",
+  "pain_point_id": "44f683e8-f2d8-50e0-87ef-865eb7ddb2f3",
+  "title_zh": "面向 Google Tasks 难民的多列表任务管理器",
+  "one_liner_zh": "让多列表重度用户一键切换列表、归档/搜索历史，并低摩擦迁离 Google Tasks iOS 回退。",
+  "recommendation_zh": "建议验证",
+  "confidence_zh": "中",
+  "target_personas": [
+    {
+      "name_zh": "长期 Google Tasks 重度用户（多列表）",
+      "quotes_zh": [
+        "我现在必须另找替代，因为这已经不再高效",
+        "我非常讨厌那个用来切换众多列表的小汉堡菜单被拿掉"
+      ]
+    },
+    {
+      "name_zh": "多列表 iPad/iPhone 切换者",
+      "quotes_zh": [
+        "左下角菜单里的分类列表去哪了？",
+        "我像傻瓜一样还在点 iPad 屏幕中间原来按钮的位置"
+      ]
+    },
+    {
+      "name_zh": "归档/搜索难民",
+      "quotes_zh": [
+        "浏览器版能关键词搜索，App 却不行",
+        "两个版本都不能把已完成任务归档备查"
+      ]
+    }
+  ],
+  "existing_solutions": [
+    {
+      "name_zh": "Todoist",
+      "weaknesses_zh": [
+        "多列表从 Google Tasks 迁移仍摩擦大",
+        "未定位为一键导入的 Tasks 替代"
+      ]
+    },
+    {
+      "name_zh": "Apple 提醒事项 / Things 3",
+      "weaknesses_zh": [
+        "提醒事项弱于多列表重度工作流",
+        "Things 仅 Apple 且日历对等不足"
+      ]
+    },
+    {
+      "name_zh": "gTasks（第三方客户端）",
+      "weaknesses_zh": [
+        "仍依赖 Google Tasks 后端与 API 限额",
+        "无法解决 Google 服务端砍功能"
+      ]
+    }
+  ],
+  "product_hypothesis_zh": "6–8 周 MVP：iOS 优先任务 App，多列表侧栏（恢复被砍汉堡 UX）、全文搜索、带时间戳归档、Google Tasks 导入 + Google 日历重复同步、迁移清单。以列表菜单回退与切换意愿评论获客；Pro $4–8/月或 $40/年。产品简称 TaskRefuge。",
+  "research_notes_zh": "12月6日 fullest 重扫（HN+App Store 实抓；GitHub 未认证 403 限流；PH/Reddit 无 token 跳过）再次出现 Google Tasks App Store 回声：14 条合并帖中 10 条在 misc@google_tasks_get_things_done。Stage2 绿灯 2 条（324 多列表、280 菜单降级）。HN 最高为微软支持锁定（ICE 168）但易度差。注意单产品回声、红海、Google 可能恢复 UI。与 11-01/10-30 同主题跨跑。下一步：访谈切换意愿评论者并测付费导入 waitlist。",
+  "confidence_basis_rationale_zh": "10 条 Google Tasks App Store 评论共享多列表 UX 回退与切换话术；与 pipe_2026-11-01_001 同簇。仍是单商店/单产品——中等置信度，validate 而非 build+high。本跑 GitHub 因未认证限流不可用。",
+  "unsupported_assumptions_zh": [
+    "仅靠列表 UX 就能从 Todoist/Things 抢走付费转化。",
+    "Google 不会在一个版本周期内恢复多列表下拉。",
+    "用户会把长年个人参考数据托付给独立开发者。"
+  ],
+  "validation_required": [
+    {
+      "experiment_zh": "私信 30 位提到列表/汉堡菜单/切换的 Google Tasks 1★ 评论用户，提供免费引导导入 + $39/年创始价 waitlist",
+      "success_criterion_zh": "≥8 回复；≥5 加入 waitlist；≥3 完成导入试用",
+      "priority": "high"
+    },
+    {
+      "experiment_zh": "做出多列表侧栏 + 搜索/归档可点击原型；对 5 位 20+ 列表用户做可用性测试",
+      "success_criterion_zh": "≥4/5 表示若导入可用会在 30 天内切换",
+      "priority": "high"
+    }
+  ],
+  "evidence_ledger": [
+    {
+      "claim_zh": "汉堡/列表导航回退在多列表用户中产生明确切换意愿",
+      "assumptions_zh": [
+        "若导入+更好列表 UX，用户会付费而非等 Google 恢复"
+      ]
+    },
+    {
+      "claim_zh": "分类/列表菜单移除被视作相对肌肉记忆的降级",
+      "assumptions_zh": [
+        "恢复侧栏 UX 足以相对 Todoist 差异化"
+      ]
+    },
+    {
+      "claim_zh": "应用内缺搜索与归档导致 Completed 堆积，不如浏览器体验",
+      "assumptions_zh": [
+        "搜索+归档是付费重度用户的表项"
+      ]
+    },
+    {
+      "claim_zh": "重复任务跨更新仍不同步到 Google 日历加深锁定挫败",
+      "assumptions_zh": [
+        "可靠日历同步是 Pro 转化杠杆"
+      ]
+    }
+  ],
+  "commercial_assessment": {
+    "switching_cost": {
+      "rationale_zh": "长列表历史与个人参考数据带来高沉没成本与谷歌生态锁定；若导入可用，学习另一任务 App 曲线中等。预填把切换意愿写成 1（漏检切换话术）——据「现在就要另找」原话上调为 7。"
+    },
+    "workaround_analysis": {
+      "current_workarounds_zh": [
+        "多列表横向滑动",
+        "用浏览器版 Google Tasks 搜索",
+        "gTasks 等仍挂 Google 后端的第三方客户端",
+        "手工迁到 Todoist/Things/提醒事项"
+      ],
+      "rationale_zh": "变通笨拙；浏览器搜索有帮助但移动端回退仍在；gTasks 不能去掉对 Google 的依赖。"
+    },
+    "buyer_mapping": {
+      "user_zh": "每天泡在 Google Tasks 的个人重度用户",
+      "beneficiary_zh": "同一人（个人效率/参考系统）",
+      "buyer_zh": "同一人用个人 App Store/订阅卡付款",
+      "champion_zh": "公开写 1★ 切换意愿评论的长期用户"
+    },
+    "persistence": {
+      "rationale_zh": "像是 Google 消费级应用疏于打磨。平台可恢复 UI，故非永久结构；历史暗示慢修/不修——在观察到 Google 响应前按 unknown/平台归属。自 10/11 月扫描跨跑复发支持持续性。"
+    },
+    "economic_impact": {
+      "quantification_notes_zh": "主要是多列表导航与重复日历同步的每日摩擦分钟，非直接 B2B 收入损失。若迁移可信，重度用户 WTP 约 $3–8/月。"
+    }
+  }
+}

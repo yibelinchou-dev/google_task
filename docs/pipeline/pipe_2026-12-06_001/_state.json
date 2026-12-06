@@ -1,0 +1,98 @@
+{
+  "pipeline_id": "pipe_2026-12-06_001",
+  "created_at": "2026-12-06T01:07:06Z",
+  "current_stage": 9,
+  "stage_status": {
+    "0": {
+      "status": "skipped",
+      "completed_at": "2026-12-06T01:07:06Z",
+      "output_file": null
+    },
+    "1": {
+      "status": "complete",
+      "completed_at": "2026-12-06T01:45:03Z",
+      "output_file": "1_pain_points.json"
+    },
+    "2": {
+      "status": "complete",
+      "completed_at": "2026-12-06T01:45:03Z",
+      "output_file": "2_scored_pain_points.json"
+    },
+    "3": {
+      "status": "complete",
+      "completed_at": "2026-12-06T01:45:03Z",
+      "output_file": "3_opportunity.json"
+    },
+    "4": {
+      "status": "complete",
+      "completed_at": "2026-12-06T01:45:03Z",
+      "output_file": "4_prd.json"
+    },
+    "5": {
+      "status": "complete",
+      "completed_at": "2026-12-06T01:45:03Z",
+      "output_file": "5_tech_spec.json"
+    },
+    "6": {
+      "status": "complete",
+      "completed_at": "2026-12-06T01:45:03Z",
+      "output_file": "6_codebase"
+    },
+    "7": {
+      "status": "complete",
+      "completed_at": "2026-12-06T01:45:03Z",
+      "output_file": "7_code_delivery.json"
+    },
+    "8": {
+      "status": "complete",
+      "completed_at": "2026-12-06T01:45:03Z",
+      "output_file": "8_deployment.json"
+    },
+    "9": {
+      "status": "complete",
+      "completed_at": "2026-12-06T01:45:03Z",
+      "output_file": "9_growth_metrics.json"
+    }
+  },
+  "decisions": {
+    "1": {
+      "decision": "GO",
+      "reviewer": "executor_agent",
+      "decided_at": "2026-12-06T01:45:03Z",
+      "note": "authorized by user full-run request"
+    },
+    "2": {
+      "decision": "PROCEED",
+      "reviewer": "executor_agent",
+      "decided_at": "2026-12-06T01:45:03Z",
+      "note": "authorized by user full-run request"
+    },
+    "3": {
+      "decision": "MERGE",
+      "reviewer": "executor_agent",
+      "decided_at": "2026-12-06T01:45:03Z",
+      "note": "local scaffold only"
+    },
+    "4": {
+      "decision": "OPTIMIZE",
+      "reviewer": "executor_agent",
+      "decided_at": "2026-12-06T01:45:03Z",
+      "note": "validate-path"
+    }
+  },
+  "mode": "manual",
+  "updated_at": "2026-12-06T01:45:03Z",
+  "radar": {
+    "config": "configs/radar.fullest_available.yaml",
+    "merged_posts": 14,
+    "sources": {
+      "hackernews": 4,
+      "github_issues": 0,
+      "app_store": 10,
+      "producthunt": "skipped_no_token",
+      "reddit": "skipped_no_oauth"
+    },
+    "fetch_started_cst": "2026-12-06 09:07:06 CST",
+    "fetch_finished_approx_cst": "2026-12-06 09:22:33 CST"
+  }
+}

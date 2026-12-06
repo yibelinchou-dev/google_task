@@ -1,0 +1,127 @@
+{
+  "post_count": 14,
+  "theme_counts": {
+    "vendor_lockin": 2
+  },
+  "multi_post_themes": {
+    "vendor_lockin": 2
+  },
+  "posts": [
+    {
+      "source": "hackernews",
+      "object_id": "50773852",
+      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+      "themes": [
+        "vendor_lockin"
+      ],
+      "comment_resonance": 0,
+      "ups": 51
+    },
+    {
+      "source": "hackernews",
+      "object_id": "50713247",
+      "title": "Ask HN: How do independent engineers make a living from open-source work?",
+      "themes": [],
+      "comment_resonance": 1,
+      "ups": 25
+    },
+    {
+      "source": "hackernews",
+      "object_id": "50708743",
+      "title": "Advice buying local AI machine",
+      "themes": [],
+      "comment_resonance": 0,
+      "ups": 13
+    },
+    {
+      "source": "hackernews",
+      "object_id": "50673800",
+      "title": "Ask HN: YC startup not paying for a take-home. What to do?",
+      "themes": [
+        "vendor_lockin"
+      ],
+      "comment_resonance": 0,
+      "ups": 13
+    },
+    {
+      "source": "app_store",
+      "object_id": "14852323461",
+      "title": "Not formatted for iPhone Duo",
+      "themes": [],
+      "comment_resonance": 0,
+      "ups": 40
+    },
+    {
+      "source": "app_store",
+      "object_id": "14804517721",
+      "title": "basic search function missing",
+      "themes": [],
+      "comment_resonance": 0,
+      "ups": 40
+    },
+    {
+      "source": "app_store",
+      "object_id": "14757302705",
+      "title": "Needs badges",
+      "themes": [],
+      "comment_resonance": 0,
+      "ups": 40
+    },
+    {
+      "source": "app_store",
+      "object_id": "14715538455",
+      "title": "Where’s the iPhone Duo app?",
+      "themes": [],
+      "comment_resonance": 0,
+      "ups": 40
+    },
+    {
+      "source": "app_store",
+      "object_id": "14714148085",
+      "title": "Needs improvement.",
+      "themes": [],
+      "comment_resonance": 0,
+      "ups": 40
+    },
+    {
+      "source": "app_store",
+      "object_id": "14611205518",
+      "title": "Stop asking for reviews!",
+      "themes": [],
+      "comment_resonance": 0,
+      "ups": 40
+    },
+    {
+      "source": "app_store",
+      "object_id": "14578489629",
+      "title": "Moved the + button for no reason",
+      "themes": [],
+      "comment_resonance": 0,
+      "ups": 40
+    },
+    {
+      "source": "app_store",
+      "object_id": "14577077262",
+      "title": "New version is a downgrade",
+      "themes": [],
+      "comment_resonance": 0,
+      "ups": 40
+    },
+    {
+      "source": "app_store",
+      "object_id": "14561702660",
+      "title": "No Longer Efficient for Multiple Lists",
+      "themes": [],
+      "comment_resonance": 0,
+      "ups": 40
+    },
+    {
+      "source": "app_store",
+      "object_id": "14557973507",
+      "title": "Repeating tasks no longer show up in Google Calendar",
+      "themes": [],
+      "comment_resonance": 0,
+      "ups": 40
+    }
+  ]
+}

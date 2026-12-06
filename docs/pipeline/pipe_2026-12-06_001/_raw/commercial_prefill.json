@@ -1,0 +1,43 @@
+{
+  "pipeline_id": "pipe_2026-12-06_001",
+  "focus_pain_point_id": "44f683e8-f2d8-50e0-87ef-865eb7ddb2f3",
+  "focus_title": "No Longer Efficient for Multiple Lists",
+  "ice_total": 324,
+  "cluster_id": "misc@google_tasks_get_things_done",
+  "cluster_size": 10,
+  "related_pain_point_ids": [
+    "364adb8c-3cf0-5441-9554-f915c1210466",
+    "00c6a5ab-162a-57af-87fa-c500ac7caebb",
+    "afa86832-6833-58ae-8792-f03a072aae75",
+    "0cda3e7d-ef27-5977-a20f-53b3e9418cd3",
+    "bb95943e-4e02-553a-9556-16ea7949885e",
+    "13d6d723-de8d-51cd-810c-373e6ebf9fb1",
+    "ee956b76-4dc4-5a61-a700-295eaa5bb7ec",
+    "e2c9afc2-11b0-5e12-a04e-fd3cb5fe094c",
+    "baa075ca-7355-5037-a6d8-0212ea13876d"
+  ],
+  "suggested_scores": {
+    "pain_score": 9,
+    "switching_willingness": 1,
+    "workaround_quality_score": 1,
+    "persistence_score": 7,
+    "competition_score": 5
+  },
+  "persistence_prefill": {
+    "root_cause_type": "unknown",
+    "owner": "platform",
+    "score": 7,
+    "rationale": "Cluster persistence_hint=structural; no GitHub lifecycle data."
+  },
+  "switch_phrases": [],
+  "workaround_phrases": [],
+  "competitor_mentions": [],
+  "pricing_snippets": [],
+  "data_sources": {
+    "external_signals": true,
+    "pain_clusters": true,
+    "domain_focus": false,
+    "mode": "broad"
+  },
+  "agent_notes": "Prefill is heuristic — Agent must override with judgment and cite evidence_ledger. In focus mode, known_competitors from domain_context drive competitor_mentions."
+}
